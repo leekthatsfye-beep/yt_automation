@@ -67,3 +67,7 @@ Thumbs.db
 
 # === Embedded git repos ===
 app/frontend/.git/
+
+# Codex hand-off (scripts/codex_assist.py): per-machine env id and state
+.codex/env_id
+.codex/state/

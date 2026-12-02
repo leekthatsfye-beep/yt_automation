@@ -9,7 +9,8 @@ echo "=== $(date) — Daily tasks starting ==="
 
 # 1. Pin purchase comments on any videos not yet pinned
 echo "[1/2] Pinning purchase comments..."
-python3 pin_short_comments.py
+# Runs exactly as before; if it fails, the error is handed to Codex Cloud (see scripts/codex_assist.py).
+python3 scripts/codex_assist.py run --name daily-pin-comments -- python3 pin_short_comments.py
 echo ""
 
 # 2. Upload fire_man short (if not yet in shorts log)
